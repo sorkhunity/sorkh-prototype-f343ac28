@@ -425,7 +425,7 @@ const cleaned = res.replace(new RegExp(backtick + backtick + backtick + "[a-z]*\
             
             {/* Hero Banner with Image & Pitch */}
             <div className="relative rounded-3xl overflow-hidden border border-slate-800/80 bg-gradient-to-br from-slate-900/90 via-slate-900/60 to-indigo-950/40 p-6 md:p-10 shadow-2xl shadow-cyan-950/20">
-              <div className="absolute inset-0 bg-cover bg-center opacity-15 mix-blend-overlay pointer-events-none" style={{ backgroundImage: `url('/__l5e/assets-v1/d020c4ee-6d67-45a9-9b78-5888ba632b03/prototype-gaming.jpg')` }} />
+              <div className="absolute inset-0 bg-cover bg-center opacity-15 mix-blend-overlay pointer-events-none" style={{ backgroundImage: `url('/__l5e/assets-v1/98d8ffa5-5795-43d1-9483-36cf17ba7406/prototype-tech.jpg')` }} />
               <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                 <div className="lg:col-span-7 space-y-4">
                   <div className="inline-flex items-center gap-2 bg-gradient-to-r from-cyan-500/25 to-fuchsia-500/25 border border-cyan-500/40 px-3 py-1 rounded-full text-cyan-300 text-xs font-bold">
@@ -457,7 +457,7 @@ const cleaned = res.replace(new RegExp(backtick + backtick + backtick + "[a-z]*\
                 <div className="lg:col-span-5">
                   <div className="relative rounded-2xl overflow-hidden border border-cyan-500/30 shadow-2xl shadow-cyan-500/20 group">
                     <img 
-                      src="/__l5e/assets-v1/d020c4ee-6d67-45a9-9b78-5888ba632b03/prototype-gaming.jpg" 
+                      src="/__l5e/assets-v1/98d8ffa5-5795-43d1-9483-36cf17ba7406/prototype-tech.jpg" 
                       alt="Cyberpunk Gaming Preview" 
                       className="w-full h-56 md:h-64 object-cover object-center group-hover:scale-105 transition-transform duration-700"
                     />

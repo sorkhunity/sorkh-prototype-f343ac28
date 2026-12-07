@@ -9,7 +9,7 @@ export const MOCK_PROMPTS: Omit<PromptItem, 'id' | 'created_at' | 'updated_at'>[
     style: 'سایبرپانک',
     mood: 'مهیج و آینده‌نگرانه',
     likes: 342,
-    imageUrl: '/__l5e/assets-v1/d020c4ee-6d67-45a9-9b78-5888ba632b03/prototype-gaming.jpg'
+    imageUrl: '/__l5e/assets-v1/98d8ffa5-5795-43d1-9483-36cf17ba7406/prototype-tech.jpg'
   },
   {
     title: 'شاهزاده انیمه در جنگل جادویی ارغوانی',
@@ -19,7 +19,7 @@ export const MOCK_PROMPTS: Omit<PromptItem, 'id' | 'created_at' | 'updated_at'>[
     style: 'انیمه ژاپنی',
     mood: 'رویایی و جادویی',
     likes: 512,
-    imageUrl: '/__l5e/assets-v1/459d47c5-f16d-4fab-a010-5ab0d6e5f8eb/prototype-education.jpg'
+    imageUrl: '/__l5e/assets-v1/98d8ffa5-5795-43d1-9483-36cf17ba7406/prototype-tech.jpg'
   },
   {
     title: 'کافه مدرن مینی‌مال با قهوه لاته آرْت',
@@ -29,7 +29,7 @@ export const MOCK_PROMPTS: Omit<PromptItem, 'id' | 'created_at' | 'updated_at'>[
     style: 'عکاسی تبلیغاتی',
     mood: 'آرام و دلنشین',
     likes: 189,
-    imageUrl: '/__l5e/assets-v1/93cf6726-b964-434f-a810-bb0755c351f9/prototype-coffee.jpg'
+    imageUrl: '/__l5e/assets-v1/98d8ffa5-5795-43d1-9483-36cf17ba7406/prototype-tech.jpg'
   },
   {
     title: 'پرتره استودیو نئون وشن پاپ آرت',
@@ -39,7 +39,7 @@ export const MOCK_PROMPTS: Omit<PromptItem, 'id' | 'created_at' | 'updated_at'>[
     style: 'عکاسی مد',
     mood: 'شیک و مدرن',
     likes: 278,
-    imageUrl: '/__l5e/assets-v1/223c68d9-64db-4c3c-a572-34b853d2ec54/prototype-commerce.jpg'
+    imageUrl: '/__l5e/assets-v1/98d8ffa5-5795-43d1-9483-36cf17ba7406/prototype-tech.jpg'
   },
   {
     title: 'گیمینگ ست‌آپ فوق کهکشانی',
@@ -49,7 +49,7 @@ export const MOCK_PROMPTS: Omit<PromptItem, 'id' | 'created_at' | 'updated_at'>[
     style: 'سه بعدی رندر',
     mood: 'انرژیک و پرهیجان',
     likes: 423,
-    imageUrl: '/__l5e/assets-v1/d020c4ee-6d67-45a9-9b78-5888ba632b03/prototype-gaming.jpg'
+    imageUrl: '/__l5e/assets-v1/98d8ffa5-5795-43d1-9483-36cf17ba7406/prototype-tech.jpg'
   },
   {
     title: 'اژدهای کریستالی در غروب افسانه‌ای',
@@ -59,6 +59,6 @@ export const MOCK_PROMPTS: Omit<PromptItem, 'id' | 'created_at' | 'updated_at'>[
     style: 'فانتزی حماسی',
     mood: 'حماسی و اسطوره‌ای',
     likes: 389,
-    imageUrl: '/__l5e/assets-v1/68ceadfc-b580-4f18-8679-0088dddd218c/prototype-travel.jpg'
+    imageUrl: '/__l5e/assets-v1/98d8ffa5-5795-43d1-9483-36cf17ba7406/prototype-tech.jpg'
   }
 ];
