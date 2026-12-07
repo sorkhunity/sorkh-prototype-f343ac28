@@ -191,7 +191,8 @@ export default function App() {
       const promptText = `Rewrite and enhance this AI image prompt to be extremely vivid, cinematic, and professional for Midjourney v6. Keep it in English prompt format with commas and descriptive tags. Original: ${currentPrompt.englishText}`;
       const res = await ai.generate(promptText);
       if (res && res.trim()) {
-        const cleaned = res.replace(new RegExp("```" + "[a-z]*\\n?", "g"), "").replace(new RegExp("```", "g"), "").trim();
+        const backtick = "`";
+const cleaned = res.replace(new RegExp(backtick + backtick + backtick + "[a-z]*\\n?", "g"), "").replace(new RegExp(backtick + backtick + backtick, "g"), "").trim();
         setCurrentPrompt(prev => ({
           ...prev,
           englishText: `${cleaned} ${prev.aspectRatio} --v 6.0`
