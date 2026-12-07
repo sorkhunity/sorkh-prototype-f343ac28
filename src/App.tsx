@@ -1,3 +1,4 @@
+import OrganizationServices from "./components/OrganizationServices";
 import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { 
   Sparkles, 
@@ -411,7 +412,8 @@ export default function App() {
             </button>
           </div>
         )}
-      </header>
+      <OrganizationServices business={"پلتفرم ساخت پرامپت برای ساخت تصویر با هو"} />
+</header>
 
       {/* Main Content Area */}
       <main className="max-w-7xl mx-auto px-4 lg:px-8 py-6 pb-24">
